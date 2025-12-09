@@ -1,0 +1,28 @@
+# Django core framework
+Django>=4.2,<5.0
+
+# Production server
+gunicorn
+
+# Database driver for PostgreSQL
+psycopg2-binary
+
+# Environment variable management
+python-dotenv
+
+# Django REST Framework (for APIs)
+djangorestframework
+
+# Cross-Origin Resource Sharing (frontend/backend communication)
+django-cors-headers
+
+# Optional: for static/media file handling
+whitenoise
+
+# Optional: for handling environment variables more safely
+environs
+
+djangorestframework-simplejwt
+whitenoise
+
+
